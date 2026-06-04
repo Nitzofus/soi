@@ -10,6 +10,10 @@ import android.view.WindowManager
 import android.widget.TextView
 import com.tuapp.productividad.R
 
+/**
+ * ETAPA 3: Gestor de overlays que muestra advertencias sobre la pantalla del usuario.
+ * Maneja la visualización de mensajes y reproducción de audio de advertencia.
+ */
 class OverlayManager(private val context: Context) {
 
     private var overlayView: View? = null

@@ -24,6 +24,13 @@ import com.tuapp.productividad.data.ConfigPreferences
 import com.tuapp.productividad.data.Stage
 import kotlinx.coroutines.launch
 
+/**
+ * ETAPA 1: Interfaz de configuración donde el usuario define las reglas.
+ * Permite al usuario:
+ * - Configurar etapas (advertencias progresivas)
+ * - Establecer apps a bloquear
+ * - Definir URLs bloqueadas
+ */
 class MainActivity : AppCompatActivity() {
 
     private lateinit var config: ConfigPreferences
