@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rojo_advertencia">#FFE53935</color>
+    <color name="naranja_medio">#FFFF9800</color>
+    <color name="fondo_overlay">#CC1A1A2E</color>
+    <color name="blanco">#FFFFFFFF</color>
+    <color name="negro">#FF000000</color>
+    <color name="gris_claro">#FFF5F5F5</color>
+</resources>
